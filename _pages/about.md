@@ -24,7 +24,7 @@ latest_posts:
   limit: 10 # leave blank to include all the blog posts
 ---
 
-Hi! I am a PhD candidate in computer science in the [Network Science Group](https://www.networkscience.nl/) at [Leiden Institute of Advanced Computer Science](https://liacs.leidenuniv.nl/), Leiden University. My research interests include the computational and algorithmic aspects of network science.
+Hi! I am a postdoc in computer science in the [Network Science Group](https://www.networkscience.nl/) at [Leiden Institute of Advanced Computer Science](https://liacs.leidenuniv.nl/), Leiden University. My research interests include the computational and algorithmic aspects of network science.
 
 Currently, I work on the [ANO-NET](https://www.universiteitleiden.nl/en/research/research-projects/science/liacs-ano-net-anonymity-in-complex-networks) project in collaboration with Statistics Netherlands (CBS).
 Our goal is to quantify the risk of re-identification in network datasets and design anonymization algorithms that balance utility and privacy.
