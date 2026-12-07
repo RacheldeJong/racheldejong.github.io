@@ -7,6 +7,22 @@ from datetime import datetime
 from scholarly import scholarly
 
 
+def normalize_scholar_user_id(scholar_user_id: str) -> str:
+    """Normalize Google Scholar user IDs from config values or profile URLs."""
+    if not scholar_user_id:
+        return scholar_user_id
+
+    scholar_user_id = scholar_user_id.strip()
+
+    if scholar_user_id.startswith("http"):
+        scholar_user_id = scholar_user_id.split("/author/")[-1].split("?", 1)[0]
+
+    if "&" in scholar_user_id:
+        scholar_user_id = scholar_user_id.split("&", 1)[0]
+
+    return scholar_user_id
+
+
 def load_scholar_user_id() -> str:
     """Load the Google Scholar user ID from the configuration file."""
     config_file = "_data/socials.yml"
@@ -24,7 +40,7 @@ def load_scholar_user_id() -> str:
                 "No 'scholar_userid' found in the configuration file. Please add 'scholar_userid' to _data/socials.yml."
             )
             sys.exit(1)
-        return scholar_user_id
+        return normalize_scholar_user_id(scholar_user_id)
     except yaml.YAMLError as e:
         print(
             f"Error parsing YAML file {config_file}: {e}. Please check the file for correct YAML syntax."
@@ -40,6 +56,8 @@ def get_scholar_citations() -> None:
     """Fetch and update Google Scholar citation data."""
     print(f"Fetching citations for Google Scholar ID: {SCHOLAR_USER_ID}")
     today = datetime.now().strftime("%Y-%m-%d")
+
+    existing_data = None
 
     # Check if the output file was already updated today
     if os.path.exists(OUTPUT_FILE):

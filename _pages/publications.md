@@ -59,6 +59,13 @@ This page contains my research outputs, including <a href="#publications">**publ
 ## Conference contributions
 
 <ul class="talks">
+    <li>
+    <span class="talk-title">Lightning talk:</span>
+    <span class="talk-description">A systematic comparison of measures for k-anonymity in complex networks - Complex networks, Granada, Spain, 2026. </span>
+    <span class="talk-links">
+      <a class="talk-link" href="{{ "/assets/pdf/slides-talks/2026-complexnetworks-lightning.pdf" | relative_url }}" target="_blank" rel="noopener noreferrer"><strong>Slides</strong></a>
+    </span>
+  </li>
   <li>
     <span class="talk-title">Lightning talk:</span>
     <span class="talk-description">Fuzzy k-anonymity in complex networks - Dutch Netsci, Leiden, The Netherlands, 2026. </span>
