@@ -13,7 +13,7 @@
 **Core Technologies:**
 
 - **Jekyll:** v4.x (Ruby static site generator)
-- **Ruby:** 3.4.2 (CI/CD workflows), latest 3.3.x (Copilot setup workflow)
+- **Ruby:** 3.4.2 (CI/CD and Copilot setup workflows)
 - **Python:** 3.13 (for nbconvert, jupyter notebook support)
 - **Node.js:** Latest (for purgecss and prettier)
 - **Docker:** Uses prebuilt image `amirpourmand/al-folio:v0.16.3` (Ruby slim-based)
