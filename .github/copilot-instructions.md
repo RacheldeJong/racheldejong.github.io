@@ -13,7 +13,7 @@
 **Core Technologies:**
 
 - **Jekyll:** v4.x (Ruby static site generator)
-- **Ruby:** 3.4.2 (CI/CD and Copilot setup workflows)
+- **Ruby:** latest Ruby 3.4.x (CI/CD and Copilot setup workflows)
 - **Python:** 3.13 (for nbconvert, jupyter notebook support)
 - **Node.js:** Latest (for purgecss and prettier)
 - **Docker:** Uses prebuilt image `amirpourmand/al-folio:v0.16.3` (Ruby slim-based)
@@ -124,7 +124,7 @@ When making changes:
 ### GitHub Workflows (in `.github/workflows/`)
 
 - **deploy.yml** – Main deployment workflow (runs on push/PR to main/master)
-  - Sets up Ruby 3.4.2, Python 3.13
+  - Sets up the latest Ruby 3.4.x release, Python 3.13
   - Installs imagemagick, nbconvert
   - Runs `bundle exec jekyll build` with JEKYLL_ENV=production
   - Runs purgecss for CSS optimization
